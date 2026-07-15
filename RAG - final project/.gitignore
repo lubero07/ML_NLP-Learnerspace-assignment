@@ -1,0 +1,17 @@
+# Ignore the Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore local configuration and environmental variables
+.env
+.streamlit/
+
+# Ignore any local vector index files if you save them later
+*.faiss
+*.index
+
+# OS files
+.DS_Store
+Thumbs.db
