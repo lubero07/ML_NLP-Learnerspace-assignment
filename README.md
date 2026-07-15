@@ -30,8 +30,11 @@ The system enforces strict data boundaries: it answers questions **only** if the
 ---
 
 ## Installation & Setup
-1. Clone the repo git clone [https://github.com/lubero07/ML-NLP-LearnerSpace.git](https://github.com/lubero07/ML-NLP-LearnerSpace.git)
-2. Configure Environment and Dependencies
+1. Clone the repo [https://github.com/lubero07/ML-NLP-LearnerSpace.git](https://github.com/lubero07/ML-NLP-LearnerSpace.git)
+2. Move to Project directory
+   ```text
+   cd ML-NLP-LearnerSpace/"RAG - final project"
+4. Configure Environment and Dependencies
    ```text
    # Initialise and activate virtual environment
    python -m venv venv
@@ -44,11 +47,11 @@ The system enforces strict data boundaries: it answers questions **only** if the
    ```text
    source venv/bin/activate #(for linux/mac)
    ```
-3. Install all frozen dependencies
+5. Install all frozen dependencies
    ```text
    pip install -r requirements.txt
    ```
-4. Set the API Credentials<br>
+6. Set the API Credentials<br>
    (For Windows)
    ```text
    $env:GEMINI_API_KEY="your_actual_api_key_here"
@@ -57,7 +60,7 @@ The system enforces strict data boundaries: it answers questions **only** if the
    ```text
    export GEMINI_API_KEY="your_actual_api_key_here"
    
-5. Launch the application
+7. Launch the application
    ```text
    streamlit run app.py
    ```
